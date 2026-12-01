@@ -71,7 +71,7 @@
       <li>In the European Economic Area, the UK and Switzerland, the game asks for your consent before ads are personalised.</li>
       <li>If Google Play tells the game you are under 13, it starts none of these partners and shows no ads.</li>
       <li>We never sell your data for money. Under some US state laws, sharing it with ad partners for personalised ads counts as a "sale" or "sharing"; section 6 says how to opt out.</li>
-      <li>You can play everything as a guest. Your progress then stays on your phone, and multiplayer only sends our server your moves and a random install ID.</li>
+      <li>You can play everything as a guest. Your progress then stays on your phone, and multiplayer only sends our server your moves and a random install ID, which our server keeps with your multiplayer rating.</li>
       <li>If you sign in with Google Play Games, your progress is also saved in your own Google account, and our game server keeps your Play Games player ID, nickname and multiplayer rating. The opponent you are matched with sees your nickname.</li>
       <li>No in-app purchases. You can sign out and delete your cloud save and your account on our server from inside the game at any time.</li>
     </ul>
@@ -96,14 +96,14 @@
       <td>Provided by Google. When you play online, our game server checks your sign-in with Google and keeps your player ID and nickname in its database</td>
     </tr>
     <tr>
-      <td><strong>Multiplayer standing</strong>: your ratings, the number of ranked matches you played and won, and when your account was created and last seen (only if you sign in)</td>
+      <td><strong>Multiplayer standing</strong>: your ratings, the number of ranked matches you played and won, and when you were last seen; for a signed-in account also when it was created</td>
       <td>To match you with players and bots of your strength and to show your rank. In a ranked match your opponent sees your rating</td>
-      <td>Our game server's database, until you delete your account</td>
+      <td>Our game server's database: a signed-in player's with their account, a guest's with their install ID (see section 4)</td>
     </tr>
     <tr>
       <td><strong>Random install ID</strong> (multiplayer only)</td>
-      <td>To match you with opponents and pick a bot of the right strength when you play as a guest</td>
-      <td>Created on your phone; our server keeps it in memory while it runs, not in a database</td>
+      <td>To match you with opponents, keep a guest's rating, and give a guest a name: "Guest" and four digits worked out from it</td>
+      <td>Created on your phone. Our server keeps it in its database with a guest's rating once the guest has played a ranked match</td>
     </tr>
     <tr>
       <td><strong>Match data</strong>: your moves, lives and score (multiplayer only)</td>
@@ -144,10 +144,10 @@
 
   <h2><span class="n">3</span>Who else sees it</h2>
   <ul>
-    <li><strong>Your opponent</strong> sees your moves during a match. If you are signed in, they also see your Play Games nickname, and in a ranked match your rating. Guests are shown to their opponent without a name.</li>
+    <li><strong>Your opponent</strong> sees your moves during a match. If you are signed in, they also see your Play Games nickname, and in a ranked match your rating. A guest is shown to their opponent as "Guest" and four digits worked out from their install ID, and in a ranked match with their rating.</li>
     <li><strong>Google Play Games Services</strong>, for sign-in and the cloud save. Our server sends Google the one-time sign-in code from your phone to confirm your account. Google handles this data under its own <a href="https://policies.google.com/privacy">Privacy Policy</a>.</li>
     <li><strong>Fly.io</strong>, which hosts our multiplayer server and its database in the European Union (Paris). See the <a href="https://fly.io/legal/privacy-policy">Fly.io Privacy Policy</a>.</li>
-    <li><strong>Hypercell</strong>, our publisher, through its software kit in the game. See <a href="https://my.hypercell.pro/terms">Hypercell's terms</a>.</li>
+    <li><strong>Hypercell</strong>, our publisher, through its software kit in the game. See the <a href="https://hypercell.games/terms-of-service/">Hypercell Privacy Policy</a>; Hypercell can be reached at <a href="mailto:game.support@hypercell.games">game.support@hypercell.games</a>.</li>
     <li><strong>Google</strong>: AdMob and Ad Manager (ads), Firebase Analytics, Crashlytics, Remote Config and Cloud Functions (analytics, crash reports, game settings and the publisher's server calls), and Google's consent form. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps</a>.</li>
     <li><strong>AppLovin</strong> (AppLovin MAX), which picks the ad you see among several ad networks. See the <a href="https://legal.applovin.com/privacy/">AppLovin Privacy Policy</a>.</li>
     <li><strong>The ad networks AppLovin works with</strong> in this game, which may receive the data above when they offer an ad: Amazon Publisher Services, BidMachine, Bigo Ads, Chartboost, DT Exchange (Digital Turbine), InMobi, ironSource, Liftoff (Vungle), Meta Audience Network, Mintegral, MobileFuse, Moloco, Ogury, Pangle (ByteDance), PubMatic, Smaato, Unity Ads, Verve, Yandex and YSO Network. AppHarbr checks the ads for quality and safety.</li>
@@ -162,6 +162,7 @@
     <li>Progress on your phone stays until you uninstall the game.</li>
     <li>Your cloud save stays in your Google account until you delete it.</li>
     <li>Your account on our server (player ID, nickname, rating) stays until you delete it, from the game or by writing to us.</li>
+    <li>A guest's install ID and rating, with the ranked matches played and won and when last seen, stay in our server's database. If the guest later signs in, they move to the account and the guest record is deleted.</li>
     <li>Everything else about multiplayer lives in our server's memory only: it is gone when a match ends or the server restarts.</li>
     <li>Data sent to Hypercell and the partners in section 3 is kept for as long as their own privacy policies say.</li>
   </ul>
@@ -171,6 +172,7 @@
     <li><strong>Sign out</strong>: in the game, open your profile and tap <strong>Sign out</strong>. You keep playing as a guest; your cloud save and your account on our server stay.</li>
     <li><strong>Delete your data</strong>: choose <strong>Sign out and delete cloud save</strong>. It deletes your cloud save and your account on our server, with its rating. This cannot be undone.</li>
     <li><strong>Delete your account without the game</strong> (for example if you lost your phone): email <a href="mailto:chess.survival.company@gmail.com">chess.survival.company@gmail.com</a> with the subject "Delete my account" and your Play Games nickname. We delete your player ID, nickname and rating from our server within 15 days and reply when it is done. Your cloud save is in your Google account: delete it from the Google Play Games app.</li>
+    <li><strong>Delete a guest's rating</strong>: a guest record holds no name, and the game does not show your install ID, so we cannot tell from an email which record is yours. Sign in with Google Play Games: your guest rating moves to your account and the guest record is deleted at once; you can then delete the account as above. Uninstalling the game gives the next install a new ID, and the old record is no longer used.</li>
     <li><strong>Delete everything on your phone</strong>: uninstall the game.</li>
     <li><strong>Unlink Google Play Games</strong>: use the settings of the Google Play Games app.</li>
     <li><strong>Change your consent to personalised ads</strong> (EEA, UK and Switzerland): in the game, open <strong>Settings</strong> and tap <strong>Ad choices</strong>. Google's consent form opens again and your new answer applies from the next ad.</li>
